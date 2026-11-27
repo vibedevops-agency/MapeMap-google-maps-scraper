@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="pin" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5B9FFF"/>
+      <stop offset="1" stop-color="#2DD4A8"/>
+    </linearGradient>
+    <linearGradient id="sheet" x1="20" y1="28" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E8F4FF"/>
+      <stop offset="1" stop-color="#C5E8DC"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#121820"/>
+  <path d="M32 8c-8.5 0-15.4 6.4-15.4 14.3 0 10.7 15.4 28.7 15.4 28.7S47.4 33 47.4 22.3C47.4 14.4 40.5 8 32 8z" fill="url(#pin)"/>
+  <circle cx="32" cy="22.5" r="5.5" fill="#121820" opacity="0.35"/>
+  <circle cx="32" cy="22.5" r="3" fill="#fff"/>
+  <rect x="22" y="34" width="28" height="20" rx="4" fill="url(#sheet)" opacity="0.95"/>
+  <rect x="26" y="39" width="14" height="2" rx="1" fill="#121820" opacity="0.25"/>
+  <rect x="26" y="44" width="20" height="2" rx="1" fill="#121820" opacity="0.18"/>
+  <rect x="26" y="49" width="16" height="2" rx="1" fill="#121820" opacity="0.12"/>
+</svg>

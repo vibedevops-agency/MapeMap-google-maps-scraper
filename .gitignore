@@ -1,0 +1,19 @@
+# OS
+Thumbs.db
+Desktop.ini
+desktop.ini
+.DS_Store
+
+# Archives (don't ship RAR/ZIP inside the repo)
+*.rar
+*.zip
+*.7z
+
+# Editor / local
+.vscode/
+.idea/
+*.log
+
+# Secrets
+.env
+.env.*
