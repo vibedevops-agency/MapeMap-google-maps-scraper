@@ -1,6 +1,6 @@
-# 🗺️ M A P E M A P
+# 🗺️ MaplyMap
 
-**MapeMap** is a Chrome extension (Manifest V3) that turns Google Maps search results into structured business data — scroll every listing, capture details, and export a CSV in one click.
+**MaplyMap** is a Chrome extension (Manifest V3) that turns Google Maps search results into structured business data — scroll every listing, capture details, and export a CSV in one click.
 
 > 🚀 **No build step.** No Node.js. Download this repo, load it in Chrome, and start scraping.
 
@@ -37,31 +37,32 @@ This repository is the **full extension source** — not a RAR or packaged CRX. 
 
 ### Option A — Download ZIP (easiest)
 
-1. On GitHub, click **Code** → **Download ZIP**
-2. Unzip the folder on your computer
-3. Open Chrome and go to `chrome://extensions/`
-4. Turn on **Developer mode** (top-right)
-5. Click **Load unpacked**
-6. Select the folder that contains `manifest.json` (the project root)
+1. On GitHub, open **[vibedevops-agency/MaplyMap](https://github.com/vibedevops-agency/MaplyMap)**
+2. Click **Code** → **Download ZIP**
+3. Unzip the folder on your computer
+4. Open Chrome and go to `chrome://extensions/`
+5. Turn on **Developer mode** (top-right)
+6. Click **Load unpacked**
+7. Select the folder that contains `manifest.json` (the project root)
 
 ### Option B — Git clone
 
 ```bash
-git clone https://github.com/vibedevops-agency/MapeMap-google-maps-scraper.git
-cd MapeMap-google-maps-scraper
+git clone https://github.com/vibedevops-agency/MaplyMap.git
+cd MaplyMap
 ```
 
-Then follow steps 3–6 from Option A, choosing this cloned folder.
+Then follow steps 4–7 from Option A.
 
 ### Pin the extension
 
-Click the puzzle icon in Chrome’s toolbar → pin **MapeMap** for quick access.
+Click the puzzle icon in Chrome’s toolbar → pin **MaplyMap** for quick access.
 
 ---
 
 ## 🎯 How to use
 
-1. Click the **MapeMap** icon in your toolbar
+1. Click the **MaplyMap** icon in your toolbar
 2. Enter a search keyword (e.g. `coffee shops in Seattle`)
 3. Click **Start** ▶️
    - Chrome opens Google Maps (or reuses an existing Maps tab)
@@ -104,7 +105,16 @@ Click the puzzle icon in Chrome’s toolbar → pin **MapeMap** for quick access
 | Permissions | `storage`, `activeTab`, `scripting`, `tabs` |
 | Host | `https://www.google.com/maps/*` |
 
-After changing code, go to `chrome://extensions/` and click **Reload** on MapeMap.
+After changing code, go to `chrome://extensions/` and click **Reload** on MaplyMap.
+
+---
+
+## 🔗 Related repos ([vibedevops-agency](https://github.com/vibedevops-agency))
+
+| Repository | Purpose |
+|------------|---------|
+| **[MaplyMap](https://github.com/vibedevops-agency/MaplyMap)** | This extension — Google Maps → CSV |
+| **[vDrop](https://github.com/vibedevops-agency/vDrop)** | Local file sharing tool |
 
 ---
 
@@ -124,4 +134,4 @@ Issues and pull requests are welcome on this repository.
 
 If no `LICENSE` file is present, clarify usage with the repository owner before redistributing.
 
-**Made with ❤️ for M A P E M A P — map it, export it.**
+**Made with ❤️ by [vibedevops-agency](https://github.com/vibedevops-agency) — map it, export it.**

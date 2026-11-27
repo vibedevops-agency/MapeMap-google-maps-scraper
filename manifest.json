@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "MapeMap — Google Maps Scraper",
+  "name": "MaplyMap — Google Maps Scraper",
   "version": "1.6.0",
-  "description": "M A P E M A P: scrape Google Maps listings, infinite scroll, export CSV.",
+  "description": "MaplyMap: scrape Google Maps listings, infinite scroll, export CSV.",
   "permissions": ["storage", "activeTab", "scripting", "tabs"],
   "host_permissions": ["https://www.google.com/maps/*"],
   "action": {
